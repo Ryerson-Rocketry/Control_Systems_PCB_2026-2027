@@ -702,9 +702,14 @@
         "filename": "baro.kicad_sch",
         "name": "Baro",
         "uuid": "c3eac241-bdcc-4b35-a1c8-3fafdb1694b9"
+      },
+      {
+        "filename": "3.3v_ldo.kicad_sch",
+        "name": "3.3v LDO",
+        "uuid": "46c695c2-9f5d-4370-aa7f-46d6d08d4343"
       }
     ],
-    "used_designators": "IC1,J5-6,J8-12,J14,#FLG1-3,R9,R13-17,FB1,#PWR1-10,#PWR13,#PWR21-22,#PWR24-25,#PWR29,#PWR33-34,#PWR49-58,#PWR61-76,D1,C1-4,C13,C30-39,U1-2,U4-5,U7,CN1",
+    "used_designators": "IC1,R1,R9,R13-17,J5-6,J8-12,J14,#FLG1-5,FB1,#PWR1-10,#PWR13,#PWR21-22,#PWR24-25,#PWR29,#PWR33-34,#PWR49-58,#PWR61-78,D1-4,C1-6,C13,C30-39,U1-2,U4-5,U7,CN1-2",
     "variants": []
   },
   "sheets": [
@@ -755,6 +760,10 @@
     [
       "ae30da69-7a6f-4cee-96a6-2479c66f7d96",
       "Connectors"
+    ],
+    [
+      "46c695c2-9f5d-4370-aa7f-46d6d08d4343",
+      "3.3v LDO"
     ]
   ],
   "text_variables": {},
