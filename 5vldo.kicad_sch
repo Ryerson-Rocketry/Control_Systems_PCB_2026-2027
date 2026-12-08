@@ -990,7 +990,7 @@
 		(at 118.11 82.55)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "422f8963-623b-4fcc-a1a8-ac3834290537")
+		(uuid "6f5dc6cf-7714-4e8d-984e-c5ea4d2fae7f")
 	)
 	(junction
 		(at 121.92 82.55)
@@ -1044,7 +1044,7 @@
 	)
 	(wire
 		(pts
-			(xy 115.57 82.55) (xy 118.11 82.55)
+			(xy 102.87 82.55) (xy 118.11 82.55)
 		)
 		(stroke
 			(width 0)
@@ -1895,7 +1895,7 @@
 	)
 	(symbol
 		(lib_id "power:VCC")
-		(at 115.57 82.55 0)
+		(at 102.87 82.55 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1906,7 +1906,7 @@
 		(fields_autoplaced yes)
 		(uuid "98ee36a2-dbd2-4b27-8894-b322adae73cb")
 		(property "Reference" "#PWR03"
-			(at 115.57 86.36 0)
+			(at 102.87 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1916,18 +1916,19 @@
 				)
 			)
 		)
-		(property "Value" "11.1V"
-			(at 115.57 77.47 0)
+		(property "Value" "+7.4V"
+			(at 105.41 81.2799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" ""
-			(at 115.57 82.55 0)
+			(at 102.87 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1938,7 +1939,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 115.57 82.55 0)
+			(at 102.87 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1949,7 +1950,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VCC\""
-			(at 115.57 82.55 0)
+			(at 102.87 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

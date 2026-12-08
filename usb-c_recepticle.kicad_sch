@@ -2117,6 +2117,16 @@
 	)
 	(wire
 		(pts
+			(xy 138.43 95.25) (xy 156.21 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0ea9e6b0-8e8d-4842-bcf2-b03bf8a737bc")
+	)
+	(wire
+		(pts
 			(xy 161.29 102.87) (xy 161.29 105.41)
 		)
 		(stroke
@@ -2264,6 +2274,16 @@
 			(type default)
 		)
 		(uuid "8906eada-0722-4105-8369-f12712d46984")
+	)
+	(wire
+		(pts
+			(xy 138.43 97.79) (xy 156.21 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8ebf4b21-2f27-4a2f-81a0-23451bd7e9e3")
 	)
 	(wire
 		(pts
@@ -2425,6 +2445,16 @@
 		)
 		(uuid "fd590778-972a-4d69-8699-a69162bc1cf4")
 	)
+	(label "USB_OTG_FS_D+"
+		(at 138.43 97.79 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3c8cc88c-f1e5-41b4-a147-86abc1905a87")
+	)
 	(label "D+TVS"
 		(at 181.61 99.06 0)
 		(effects
@@ -2434,6 +2464,16 @@
 			(justify left bottom)
 		)
 		(uuid "94501989-a490-4fa6-a08f-0c87e3affa54")
+	)
+	(label "USB_OTG_FS_D-"
+		(at 138.43 95.25 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d52db4c2-e803-4cae-8755-fbb3ed52bae1")
 	)
 	(label "D-TVS"
 		(at 181.61 93.98 0)
@@ -3200,13 +3240,14 @@
 			)
 		)
 		(property "Value" "V_USBF"
-			(at 82.55 66.04 0)
+			(at 85.09 69.8499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" ""
