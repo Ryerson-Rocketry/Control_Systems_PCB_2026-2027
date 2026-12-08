@@ -759,26 +759,24 @@
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U"
-				(at -12.7 6.08 0)
+			(property "Reference" "U8"
+				(at 0 10.16 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left bottom)
 				)
 			)
 			(property "Value" "TL1963A-33DCYR"
-				(at -12.7 -9.08 0)
+				(at 0 7.62 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left top)
 				)
 			)
 			(property "Footprint" "TL1963A-33DCYR:VREG_TL1963A-33DCYR"
@@ -949,7 +947,7 @@
 						)
 					)
 				)
-				(pin output line
+				(pin power_out line
 					(at 17.78 2.54 180)
 					(length 5.08)
 					(name "OUT"
@@ -1303,6 +1301,10 @@
 		(color 0 0 0 0)
 		(uuid "fd281935-b44a-4902-82ba-b87481fc3ece")
 	)
+	(no_connect
+		(at 111.76 88.9)
+		(uuid "7d0ee755-6cb7-47d4-9653-0d7f4d4f0251")
+	)
 	(wire
 		(pts
 			(xy 168.91 78.74) (xy 185.42 78.74)
@@ -1355,16 +1357,6 @@
 	)
 	(wire
 		(pts
-			(xy 185.42 78.74) (xy 196.85 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "395b2cf9-bf00-4588-8d84-28a2c4d27b4e")
-	)
-	(wire
-		(pts
 			(xy 53.34 67.31) (xy 68.58 67.31)
 		)
 		(stroke
@@ -1392,6 +1384,16 @@
 			(type default)
 		)
 		(uuid "52a477ec-a428-4da3-8fc1-900099fbad4c")
+	)
+	(wire
+		(pts
+			(xy 185.42 78.74) (xy 196.85 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5953c02f-ed33-4073-b593-941e6be3ccd4")
 	)
 	(wire
 		(pts
@@ -1847,7 +1849,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2aaf3b71-d6e3-4750-9866-b7c645d8a2c4")
-		(property "Reference" "U5"
+		(property "Reference" "U9"
 			(at 151.13 71.12 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2002,7 +2004,7 @@
 		(instances
 			(project "Control_Systems_PCB_2026-2027"
 				(path "/46c695c2-9f5d-4370-aa7f-46d6d08d4343"
-					(reference "U5")
+					(reference "U9")
 					(unit 1)
 				)
 			)
@@ -2577,7 +2579,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b4371dc1-1c3f-4112-9503-d4e945045b55")
-		(property "Reference" "U9"
+		(property "Reference" "U10"
 			(at 101.6 71.12 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2657,7 +2659,7 @@
 		(instances
 			(project "Control_Systems_PCB_2026-2027"
 				(path "/46c695c2-9f5d-4370-aa7f-46d6d08d4343"
-					(reference "U9")
+					(reference "U10")
 					(unit 1)
 				)
 			)

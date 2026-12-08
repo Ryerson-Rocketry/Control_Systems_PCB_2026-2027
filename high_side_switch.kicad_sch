@@ -1466,7 +1466,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "89bb9459-9604-4758-8c46-09378a07c42b")
-		(property "Reference" "U11"
+		(property "Reference" "U12"
 			(at 135.89 57.15 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1557,7 +1557,7 @@
 		(instances
 			(project "Control_Systems_PCB_2026-2027"
 				(path "/a4375eae-464a-4d66-a9dd-4461f482e581"
-					(reference "U11")
+					(reference "U12")
 					(unit 1)
 				)
 			)

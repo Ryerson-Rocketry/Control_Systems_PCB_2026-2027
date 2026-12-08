@@ -2059,7 +2059,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "096f5a7f-4b41-4335-acbe-f9033409f824")
-		(property "Reference" "U2"
+		(property "Reference" "U6"
 			(at 123.19 88.9 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2295,7 +2295,7 @@
 		(instances
 			(project "Control_Systems_PCB_2026-2027"
 				(path "/7cfd59ec-76fc-4d72-a227-1a1b7bff4357"
-					(reference "U2")
+					(reference "U6")
 					(unit 1)
 				)
 			)

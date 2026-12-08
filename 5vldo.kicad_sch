@@ -475,7 +475,7 @@
 						)
 					)
 				)
-				(pin passive line
+				(pin power_in line
 					(at 0 -2.54 0)
 					(length 5.08)
 					(name "IN"
@@ -511,7 +511,7 @@
 						)
 					)
 				)
-				(pin passive line
+				(pin power_out line
 					(at 35.56 0 180)
 					(length 5.08)
 					(name "OUT"
@@ -975,12 +975,6 @@
 		(uuid "25c2a83d-5e1c-4aad-9f2a-1b99b4a36ffa")
 	)
 	(junction
-		(at 180.34 80.01)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "18e9784a-9c94-463c-9ae0-f9d0267dbf22")
-	)
-	(junction
 		(at 170.18 102.87)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -991,6 +985,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6f5dc6cf-7714-4e8d-984e-c5ea4d2fae7f")
+	)
+	(junction
+		(at 180.34 80.01)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6f816210-6689-409f-aeeb-1888c79e2632")
 	)
 	(junction
 		(at 121.92 82.55)
@@ -1094,6 +1094,16 @@
 	)
 	(wire
 		(pts
+			(xy 185.42 73.66) (xy 185.42 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "709cdcb4-a940-4f06-aa6f-1fcebe55cca6")
+	)
+	(wire
+		(pts
 			(xy 158.75 90.17) (xy 170.18 90.17)
 		)
 		(stroke
@@ -1124,16 +1134,6 @@
 	)
 	(wire
 		(pts
-			(xy 180.34 80.01) (xy 186.69 80.01)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "939dcbcc-914c-4491-afe9-118e1eab9567")
-	)
-	(wire
-		(pts
 			(xy 170.18 87.63) (xy 170.18 90.17)
 		)
 		(stroke
@@ -1151,6 +1151,16 @@
 			(type default)
 		)
 		(uuid "a27a9342-ef3b-4090-89a1-35f8cf1a5b34")
+	)
+	(wire
+		(pts
+			(xy 185.42 80.01) (xy 180.34 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a286f9f8-25ee-4f19-b82d-4a109783bea9")
 	)
 	(wire
 		(pts
@@ -1974,7 +1984,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 186.69 80.01 0)
+		(at 185.42 73.66 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1985,7 +1995,7 @@
 		(fields_autoplaced yes)
 		(uuid "a1d3d792-9aa3-4508-a7b6-46d6c1ca5758")
 		(property "Reference" "#PWR06"
-			(at 186.69 83.82 0)
+			(at 185.42 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1996,7 +2006,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 186.69 74.93 0)
+			(at 185.42 68.58 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2006,7 +2016,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 186.69 80.01 0)
+			(at 185.42 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2017,7 +2027,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 186.69 80.01 0)
+			(at 185.42 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2028,7 +2038,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 186.69 80.01 0)
+			(at 185.42 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

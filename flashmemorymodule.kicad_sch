@@ -886,7 +886,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f3f68585-9a58-4d61-8d37-2a2d262194f6")
-		(property "Reference" "U3"
+		(property "Reference" "U5"
 			(at 153.67 88.9 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1028,7 +1028,7 @@
 		(instances
 			(project "Control_Systems_PCB_2026-2027"
 				(path "/ff9dd844-8656-4733-849c-7c804d2dce6d"
-					(reference "U3")
+					(reference "U5")
 					(unit 1)
 				)
 			)
