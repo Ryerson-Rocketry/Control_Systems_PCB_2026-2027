@@ -1278,7 +1278,7 @@
 		)
 		(uuid "650f27aa-020c-4f08-955a-5bc9cbb00e40")
 	)
-	(label "SPI1_NSS"
+	(label "IMU_CS"
 		(at 109.22 77.47 180)
 		(effects
 			(font
@@ -1538,7 +1538,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4ec26b42-6dc8-4ce7-a9fb-95ca813d0965")
-		(property "Reference" "U8"
+		(property "Reference" "U4"
 			(at 132.08 62.23 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1758,7 +1758,7 @@
 		(instances
 			(project "Control_Systems_PCB_2026-2027"
 				(path "/8d8da9fa-3630-49c7-9b02-92000b9bf869"
-					(reference "U8")
+					(reference "U4")
 					(unit 1)
 				)
 			)

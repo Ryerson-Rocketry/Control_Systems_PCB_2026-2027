@@ -1455,58 +1455,6 @@
 			(embedded_fonts no)
 		)
 	)
-	(arc
-		(start 194.31 83.82)
-		(mid 194.4957 83.3692)
-		(end 194.945 83.185)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "202892a1-8916-4f61-8f99-cc1cb00caac8")
-	)
-	(arc
-		(start 194.945 84.455)
-		(mid 194.4992 84.2673)
-		(end 194.31 83.82)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "4b863f3a-a9c7-464e-b84c-2550b4880ccb")
-	)
-	(arc
-		(start 194.31 78.74)
-		(mid 194.4957 78.2892)
-		(end 194.945 78.105)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "71b7cd1a-6046-41c6-8351-788c76526575")
-	)
-	(arc
-		(start 194.945 79.375)
-		(mid 194.4992 79.1873)
-		(end 194.31 78.74)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "d3300fed-3d15-4eb2-8454-f606b51b3c8e")
-	)
 	(text "GPS (NEO-M9N)\n"
 		(exclude_from_sim no)
 		(at 149.606 53.848 0)
@@ -1542,12 +1490,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3ee9ae88-43d0-4702-bff3-c18643a533d0")
-	)
-	(junction
-		(at 189.23 83.82)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "5147668c-0514-4200-bcd1-aeb07251b747")
 	)
 	(junction
 		(at 175.26 78.74)
@@ -1605,16 +1547,6 @@
 	)
 	(wire
 		(pts
-			(xy 181.61 83.82) (xy 189.23 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "07e2051c-2890-4c0f-8daa-040e2ea3a0a2")
-	)
-	(wire
-		(pts
 			(xy 109.22 73.66) (xy 118.11 73.66)
 		)
 		(stroke
@@ -1662,16 +1594,6 @@
 			(type default)
 		)
 		(uuid "3277ec85-0401-4045-99b8-d5ddcce14ae1")
-	)
-	(wire
-		(pts
-			(xy 189.23 78.74) (xy 194.31 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "344ec1e0-eaff-4bdf-97a1-a83ac2a5b1cc")
 	)
 	(wire
 		(pts
@@ -1805,7 +1727,7 @@
 	)
 	(wire
 		(pts
-			(xy 189.23 83.82) (xy 194.31 83.82)
+			(xy 181.61 83.82) (xy 189.23 83.82)
 		)
 		(stroke
 			(width 0)
@@ -2427,87 +2349,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:Conn_Coaxial")
-		(at 189.23 78.74 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "a35f458c-ade2-4c45-9214-c264c2f8d351")
-		(property "Reference" "J3"
-			(at 183.642 72.136 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "5-1814832-2"
-			(at 183.642 74.676 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 189.23 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 189.23 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)"
-			(at 189.23 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "726af46b-7371-4c16-8f6e-9b8e99fa7cb5")
-		)
-		(pin "1"
-			(uuid "5bca4a7c-b944-48cd-b09e-acebf4bba431")
-		)
-		(instances
-			(project "Control_Systems_PCB_2026-2027"
-				(path "/4cb8d8c9-28c6-4034-89a3-cec1725e3c68"
-					(reference "J3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:+3.3V")
 		(at 109.22 123.19 0)
 		(unit 1)
@@ -2597,7 +2438,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ba0f7342-5f09-4510-b61e-8a99a0eeab2a")
-		(property "Reference" "U6"
+		(property "Reference" "U2"
 			(at 143.1133 130.81 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2727,7 +2568,7 @@
 		(instances
 			(project "Control_Systems_PCB_2026-2027"
 				(path "/4cb8d8c9-28c6-4034-89a3-cec1725e3c68"
-					(reference "U6")
+					(reference "U2")
 					(unit 1)
 				)
 			)
@@ -2884,6 +2725,87 @@
 			(project "Control_Systems_PCB_2026-2027"
 				(path "/4cb8d8c9-28c6-4034-89a3-cec1725e3c68"
 					(reference "#PWR027")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_Coaxial")
+		(at 189.23 78.74 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e4082910-d71c-42aa-a4db-b862bdb563a9")
+		(property "Reference" "J21"
+			(at 189.23 74.676 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Conn_Coaxial"
+			(at 190.754 81.534 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 189.23 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 189.23 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)"
+			(at 189.23 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e143cf69-7cae-4502-b959-47bf158789f2")
+		)
+		(pin "2"
+			(uuid "b11df42a-a2be-4ca9-bbc7-721e99782b3e")
+		)
+		(instances
+			(project "Control_Systems_PCB_2026-2027"
+				(path "/4cb8d8c9-28c6-4034-89a3-cec1725e3c68"
+					(reference "J21")
 					(unit 1)
 				)
 			)

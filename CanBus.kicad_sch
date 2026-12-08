@@ -1443,12 +1443,6 @@
 		)
 	)
 	(junction
-		(at 85.09 90.17)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "13c7efce-b374-4bf8-9e34-9623117c7a49")
-	)
-	(junction
 		(at 196.85 87.63)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1465,6 +1459,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3de2a63e-54aa-4ae5-8f15-38c5b4a1cbc8")
+	)
+	(junction
+		(at 77.47 102.87)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "429034ee-efda-4ae2-8555-76f9f5a9aa07")
 	)
 	(junction
 		(at 160.02 100.33)
@@ -1491,10 +1491,10 @@
 		(uuid "78f80ca9-8338-456b-b896-9577c74337b4")
 	)
 	(junction
-		(at 85.09 102.87)
+		(at 77.47 90.17)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "96935bdb-4602-41f6-ac48-52ffdf2ed0f4")
+		(uuid "865a3235-d3fa-4283-8012-2fc762803878")
 	)
 	(junction
 		(at 160.02 87.63)
@@ -1520,7 +1520,7 @@
 	)
 	(wire
 		(pts
-			(xy 85.09 88.9) (xy 85.09 90.17)
+			(xy 77.47 88.9) (xy 77.47 90.17)
 		)
 		(stroke
 			(width 0)
@@ -1610,16 +1610,6 @@
 	)
 	(wire
 		(pts
-			(xy 77.47 90.17) (xy 85.09 90.17)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "346df957-6f57-416b-9534-bc0087048ddd")
-	)
-	(wire
-		(pts
 			(xy 116.84 95.25) (xy 116.84 102.87)
 		)
 		(stroke
@@ -1680,7 +1670,7 @@
 	)
 	(wire
 		(pts
-			(xy 85.09 102.87) (xy 85.09 105.41)
+			(xy 77.47 102.87) (xy 77.47 105.41)
 		)
 		(stroke
 			(width 0)
@@ -1800,6 +1790,16 @@
 	)
 	(wire
 		(pts
+			(xy 77.47 90.17) (xy 92.71 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "792bcbf6-f6af-4dfe-970a-dc7163a408e6")
+	)
+	(wire
+		(pts
 			(xy 139.7 97.79) (xy 152.4 97.79)
 		)
 		(stroke
@@ -1820,16 +1820,6 @@
 	)
 	(wire
 		(pts
-			(xy 85.09 90.17) (xy 92.71 90.17)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "98d4944e-c438-4b2e-a169-5fe3f1ffd41b")
-	)
-	(wire
-		(pts
 			(xy 160.02 87.63) (xy 185.42 87.63)
 		)
 		(stroke
@@ -1847,16 +1837,6 @@
 			(type default)
 		)
 		(uuid "a86f6dff-6510-437f-b834-d8decf15ea8f")
-	)
-	(wire
-		(pts
-			(xy 85.09 102.87) (xy 92.71 102.87)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a9f7fdcf-71ad-417a-8608-60e54cee8743")
 	)
 	(wire
 		(pts
@@ -1900,7 +1880,7 @@
 	)
 	(wire
 		(pts
-			(xy 77.47 102.87) (xy 85.09 102.87)
+			(xy 77.47 102.87) (xy 92.71 102.87)
 		)
 		(stroke
 			(width 0)
@@ -2079,7 +2059,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "096f5a7f-4b41-4335-acbe-f9033409f824")
-		(property "Reference" "U2"
+		(property "Reference" "U6"
 			(at 123.19 88.9 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2315,7 +2295,7 @@
 		(instances
 			(project "Control_Systems_PCB_2026-2027"
 				(path "/7cfd59ec-76fc-4d72-a227-1a1b7bff4357"
-					(reference "U2")
+					(reference "U6")
 					(unit 1)
 				)
 			)
@@ -3120,7 +3100,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 85.09 105.41 0)
+		(at 77.47 105.41 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3131,7 +3111,7 @@
 		(fields_autoplaced yes)
 		(uuid "9540e510-2ad3-45f1-9d4a-16a59debfc8b")
 		(property "Reference" "#PWR010"
-			(at 85.09 111.76 0)
+			(at 77.47 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3142,7 +3122,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 85.09 110.49 0)
+			(at 77.47 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3153,7 +3133,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 85.09 105.41 0)
+			(at 77.47 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3164,7 +3144,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 85.09 105.41 0)
+			(at 77.47 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3175,7 +3155,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 85.09 105.41 0)
+			(at 77.47 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3199,7 +3179,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 85.09 88.9 0)
+		(at 77.47 88.9 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3209,7 +3189,7 @@
 		(dnp no)
 		(uuid "967e5a57-ea17-4f4e-baee-6b09a6435684")
 		(property "Reference" "#PWR09"
-			(at 85.09 92.71 0)
+			(at 77.47 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3220,7 +3200,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 85.09 84.836 0)
+			(at 77.47 84.836 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3230,7 +3210,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 85.09 88.9 0)
+			(at 77.47 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3241,7 +3221,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 85.09 88.9 0)
+			(at 77.47 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3252,7 +3232,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 85.09 88.9 0)
+			(at 77.47 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

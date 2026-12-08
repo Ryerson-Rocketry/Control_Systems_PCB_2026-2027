@@ -702,9 +702,29 @@
         "filename": "baro.kicad_sch",
         "name": "Baro",
         "uuid": "c3eac241-bdcc-4b35-a1c8-3fafdb1694b9"
+      },
+      {
+        "filename": "3.3v_ldo.kicad_sch",
+        "name": "3.3v LDO",
+        "uuid": "46c695c2-9f5d-4370-aa7f-46d6d08d4343"
+      },
+      {
+        "filename": "mag.kicad_sch",
+        "name": "Mag",
+        "uuid": "550ada98-decb-43c5-ba32-70e0f6bfba00"
+      },
+      {
+        "filename": "high_side_switch.kicad_sch",
+        "name": "High Side Switch",
+        "uuid": "a4375eae-464a-4d66-a9dd-4461f482e581"
+      },
+      {
+        "filename": "buckconverter.kicad_sch",
+        "name": "BuckConverter",
+        "uuid": "bb0bae10-168c-408e-8afb-eb860c56be15"
       }
     ],
-    "used_designators": "IC1,J5-6,J8-12,J14,#FLG1-3,R9,R13-17,FB1,#PWR1-10,#PWR13,#PWR21-22,#PWR24-25,#PWR29,#PWR33-34,#PWR49-58,#PWR61-76,D1,C1-4,C13,C30-39,U1-2,U4-5,U7,CN1",
+    "used_designators": "IC1,J5-21,R1-2,R9,R13-30,#FLG1-6,FB1,#PWR1-10,#PWR13,#PWR21-22,#PWR24-25,#PWR29,#PWR33-34,#PWR47-58,#PWR61-117,D1-6,D13-39,C1-7,C9,C13,C30-61,U1-2,U4-5,U7,U9-13,CN1-2,LS1,Q1-4,L1,NT1,Y1",
     "variants": []
   },
   "sheets": [
@@ -755,6 +775,22 @@
     [
       "ae30da69-7a6f-4cee-96a6-2479c66f7d96",
       "Connectors"
+    ],
+    [
+      "46c695c2-9f5d-4370-aa7f-46d6d08d4343",
+      "3.3v LDO"
+    ],
+    [
+      "550ada98-decb-43c5-ba32-70e0f6bfba00",
+      "Mag"
+    ],
+    [
+      "a4375eae-464a-4d66-a9dd-4461f482e581",
+      "High Side Switch"
+    ],
+    [
+      "bb0bae10-168c-408e-8afb-eb860c56be15",
+      "BuckConverter"
     ]
   ],
   "text_variables": {},

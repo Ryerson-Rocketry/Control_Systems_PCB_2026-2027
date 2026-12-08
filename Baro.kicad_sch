@@ -806,15 +806,15 @@
 		)
 		(uuid "7ba82be5-88e8-44e7-afef-bc01ed27126c")
 	)
-	(label "PD10_CS"
+	(label "BAROMETER_CS"
 		(at 128.27 110.49 0)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 0.762 0.762)
 			)
 			(justify left bottom)
 		)
-		(uuid "b9c12686-8b19-459a-aff4-a3f2c072315b")
+		(uuid "a1b7c17d-2dcb-4687-80d3-36d260e29cd6")
 	)
 	(label "SPI2_MISO"
 		(at 128.27 102.87 0)
@@ -1073,7 +1073,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b35ee652-4f36-48ee-aec6-4afb8f03bf39")
-		(property "Reference" "U1"
+		(property "Reference" "U8"
 			(at 157.48 104.1399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1155,7 +1155,7 @@
 		(instances
 			(project "Control_Systems_PCB_2026-2027"
 				(path "/c3eac241-bdcc-4b35-a1c8-3fafdb1694b9"
-					(reference "U1")
+					(reference "U8")
 					(unit 1)
 				)
 			)
